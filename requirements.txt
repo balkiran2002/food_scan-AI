@@ -1,0 +1,8 @@
+torch>=2.0.0
+torchvision
+timm==0.9.11
+opencv-python
+Pillow
+numpy
+pandas
+tqdm
